@@ -3,16 +3,15 @@
   "subtitle": "Maak kennis met de tandartsen en mondhygiënisten van Tandartspraktijk Zonnelaan.",
   "doctors": [
     {
-      "name": "Drs. Ramez Seawish",
+      "name": "Drs. R. Seawish",
       "role": "Tandarts",
       "license_type": "BIG",
       "license_number": "69910113002",
       "specializations": "Algemene tandheelkunde, implantologie, klikgebit ",
-      "languages": "Nederlands / Engels ",
       "photo": "images/team/ramez.jpeg"
     },
     {
-      "name": "Drs. Harm Broekema",
+      "name": "Drs. H. Broekema",
       "role": "Tandarts ",
       "license_type": "BIG",
       "license_number": "0123456778",
@@ -27,13 +26,13 @@
       "photo": "images/team/Nita.jpeg"
     },
     {
-      "name": "Gioia Klijn",
+      "name": "Gioia",
       "role": "Tandarts i.o. / preventie ",
       "languages": "Nederlands / Engels /Duits",
       "photo": "images/team/20261006_123730-1.jpg"
     },
     {
-      "name": "Sophia Nooij",
+      "name": "Sophia ",
       "role": "Tandartsassistente I.O.",
       "languages": "Nederlands / Engels ",
       "photo": "images/team/20261006_124036-1.jpg"
