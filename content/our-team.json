@@ -12,7 +12,7 @@
     },
     {
       "name": "Drs. H. Broekema",
-      "role": "Tandarts ",
+      "role": "ZZP-Tandarts ",
       "license_type": "BIG",
       "license_number": "0123456778",
       "specializations": "Algemene tandheelkunde",
@@ -25,7 +25,7 @@
     },
     {
       "name": "Gioia",
-      "role": "Tandarts i.o. / preventie ",
+      "role": "Tandarts i.o. / Preventie ",
       "photo": "images/team/20261006_123730.jpg"
     },
     {
@@ -35,7 +35,8 @@
     },
     {
       "name": "Dikran Balian",
-      "role": " Tandprotheticus / Klinisch prothese technicus "
+      "role": " Tandprotheticus / Klinisch prothese technicus ",
+      "photo": "images/team/motion_photo_52131587939550863.jpg"
     }
   ]
 }
